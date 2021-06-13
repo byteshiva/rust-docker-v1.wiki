@@ -5,3 +5,7 @@ Welcome to the rust-docker-v1 wiki!
 
 
 https://www.geeksforgeeks.org/docker-expose-instruction/
+
+
+Rust Warp Auth
+https://blog.joco.dev/posts/warp_auth_server_tutorial
