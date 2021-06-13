@@ -8,4 +8,4 @@ https://www.geeksforgeeks.org/docker-expose-instruction/
 
 
 Rust Warp Auth
-https://blog.joco.dev/posts/warp_auth_server_tutorial
+1. https://blog.joco.dev/posts/warp_auth_server_tutorial
